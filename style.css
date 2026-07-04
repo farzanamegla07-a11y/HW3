@@ -1,0 +1,47 @@
+*{
+	margin: 0;
+}
+.header{
+	color: white;
+	background-image: url(BG.png);
+	background-color: white;
+	background-size: cover;
+}
+.build{
+	padding: 60px;
+}
+.learn{
+	color: white;
+	background-color: blue;
+	border-color: rgb(0, 0, 0);
+	border: 2px solid;
+}
+.layouts{
+	text-align: center;
+	background-image: url(BG1.png);
+	background-size: cover;
+}
+.webdesign{
+	color: black;
+}
+.about{
+	text-align: center;
+	background-image: url(BG.png);
+	background-size: cover;
+}
+.read{
+	color: white;
+	background-color: blue;
+	border-color: rgb(255, 74, 74);
+	border: 2px solid;
+}
+.footer{
+	color: white;
+	    background-image: url(BG1.png);
+		background-size: cover;
+}
+.footer2{
+	text-align: center;
+	color: white;
+	background-color: slateblue;
+}	
